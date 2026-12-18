@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#81D9E2"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sudoku Generator"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            android:layout_marginBottom="30dp"/>
+
+        <GridLayout
+            android:id="@+id/sudokuGrid"
+            android:layout_width="360dp"
+            android:layout_height="360dp"
+            android:background="@color/white"
+            android:columnCount="9"
+            android:rowCount="9"/>
+
+        <TextView
+            android:id="@+id/tvInvalidBoxes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Invalid boxes: 0"
+            android:textSize="20sp"
+            android:layout_marginTop="20dp"
+            />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnGenerate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#EDD771"
+            android:text="Generate Sudoku"
+            android:layout_marginTop="20dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnTask2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#EDD771"
+            android:text="Run Task 2"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:id="@+id/tvTask2Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="TASK 2 - BATCH GENERATION"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvTask2Status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Status: Not started"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvTask2Progress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Solutions saved: 0 / 10,000"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvThreads"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Generator threads: 4&#10;Checker threads: 4&#10;Saver thread: 1"
+            android:textSize="16sp" />
+
+        <ProgressBar
+            android:id="@+id/task2ProgressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:max="10000"
+            android:progress="0" />
+
+        <TextView
+            android:id="@+id/tvTask2Percent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="0%"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvSaveLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Files saved to: SudokuBoards/"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+
+
+</ScrollView>
